@@ -1,0 +1,90 @@
+
+body {
+  background-image: url("../Imagens/Background_Pé.png");
+  background-size: cover;
+}
+
+.fundo_todo {
+  background-color: #AF350B;
+}
+
+.fieldset_pai {
+  width: 500px;
+  background-color: white;
+  margin: 0 auto;
+}
+
+.fieldset_filho {
+  background-color: #F98C75;
+}
+
+.formulario {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+label {
+  color: aliceblue;
+  font-size: 18px;
+}
+
+.periodos {
+  background-color: aliceblue;
+}
+
+.caixa_padrao {
+    width: 300px;
+}
+
+.centralizar {
+    text-align: center;
+}
+
+.alinhar {
+    margin-left: 20px
+}
+
+textarea {
+  resize: vertical;
+}
+
+.container {
+    display: flex;
+    margin-left: 150px;
+    align-items: center;
+    gap: 20px;
+}
+
+.seta {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.seta a {
+    position: relative;
+    left: 30px;
+    font-size: 20px;
+    text-decoration: none;
+}
+
+.textos {
+  margin-left: 100px;
+  text-align: center;
+}
+
+h1 {
+  text-align: center;
+  color:aliceblue;
+  margin-left: 340px;
+}
+
+h2 {
+  color:aliceblue;
+  font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif
+}
+
+.textos .container .seta img {
+  margin-left: 280px;
+}

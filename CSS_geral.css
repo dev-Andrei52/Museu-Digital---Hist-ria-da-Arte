@@ -1,0 +1,226 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap');
+
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+body {
+  background: #f4f5f7;
+  color: #111827;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    background-color: #AF350B;
+    color: white;
+    padding: 10px;
+    font-size: 10px;
+    height: 100px;
+    overflow: hidden;
+    box-shadow: 0px 0px 20px black;
+}
+
+.logo {
+    margin-right: 20px;
+    width: 200px;
+    height: 80px;
+}
+
+.menu-lateral {
+    background: #AF350B;
+    position: fixed;
+    top: 120px; 
+    left: 4px;
+    padding: 6px;
+    border-radius: 8px;
+}
+
+.menu-lateral a {
+    display: block;
+    text-decoration: none;
+    padding: 5px 7px;
+    margin: 4px 0;
+    background: #F98C75;
+    border-radius: 6px;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.menu-lateral a:hover {
+    background: #ffffff;;
+    font-size: 16px;
+}
+
+nav {
+    flex: 1;
+}
+
+nav ul {
+    display: flex;
+    text-align: justify;
+    justify-content: space-between;
+    align-items: center;
+    list-style: none;
+    padding-left: 0;
+}
+
+nav a {
+    display: inline-block;
+    position: relative;
+    padding: 6px 8px;
+    font-size: 20px;
+    color: white;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    text-decoration: none;
+}
+
+nav a:hover {
+    font-size: 20px;
+    font-family: comic sans ms;
+    color: #e8a48d;
+}
+
+nav a::after {
+  content: "";
+  width: 0%;
+  height: 4px;
+  border-radius: 2px;
+  background: #e8a48d;  
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  transition: 0.3s ease-in-out;
+}
+
+nav a:hover::after {
+    width: 100%;
+}
+
+.space {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+h2 {
+    text-align: center;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 40px;
+}
+
+h3 {
+  font-family: "Great Vibes", cursive;
+  font-style: normal;
+  text-align: center;
+  font-size: 40px;
+  color: #111827;
+  letter-spacing: 0.3px;
+}
+
+.texto {
+    width: 70%;
+    margin: 0 auto;
+    text-align: justify;
+    font-size: 20px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.galeria {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: space-evenly;
+}
+
+table.galeria {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 20px;
+  table-layout: fixed;
+  background: transparent;
+}
+
+table.galeria td {
+  vertical-align: top;
+  padding: 8px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(16,24,40,0.06);
+  text-align: center;
+}
+
+table.galeria td img {
+  display: block;
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  border-radius: 8px;
+  background: #eee;
+}
+
+tr.title td {
+  font-weight: 700;
+  font-size: 15px;
+  text-align: center;
+  padding-top: 10px;
+  background: transparent;
+  box-shadow: none;
+}
+
+tr.autor td {
+  font-weight: 600;
+  font-size: 14px;
+  text-align: center;
+  color: #555;
+  background: transparent;
+  box-shadow: none;
+}
+
+tr.data td {
+  font-size: 13px;
+  font-style: italic;
+  text-align: center;
+  color: #888;
+  background: transparent;
+  box-shadow: none;
+}
+
+table.galeria td {
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+table.galeria td:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 24px rgba(16,24,40,0.12);
+}
+
+table.galeria td img {
+  transition: transform 0.35s ease;
+}
+
+table.galeria td:hover img {
+  transform: scale(1.04);
+}
+
+@media (max-width: 720px) {
+  table.galeria td {
+    display: block;
+    width: 100%;
+  }
+  table.galeria td img { height: 240px; }
+  table.galeria { border-spacing: 14px; }
+}
+
+@media (max-width: 600px) {
+    nav ul {
+        gap: 8px;
+    }
+    header {
+        font-size: 16px;
+    }
+}

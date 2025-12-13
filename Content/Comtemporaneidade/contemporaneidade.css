@@ -1,0 +1,41 @@
+.galeria {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 30px auto;
+    text-align: center;
+}
+
+.galeria img {
+    width: 100px;
+    height: 100px;
+    border-radius: 8px;
+}
+
+.galeria td {
+    padding: 10px;
+}
+
+.galeria .title td {
+    font-weight: bold;
+    font-size: 17px;
+}
+
+.galeria .autor td {
+    font-style: italic;
+    color: #444;
+}
+
+.galeria .data td {
+    color: #333;
+    font-size: 14px;
+}
+
+.verde {
+    color: rgb(75, 189, 0);
+}
+
+.Forte {
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    letter-spacing: 2px;
+    font-size: 26px !important;
+}

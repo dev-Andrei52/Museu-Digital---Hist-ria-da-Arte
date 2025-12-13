@@ -1,0 +1,30 @@
+
+.backgrounds {
+    width: 70%;
+    height: 350px;
+    border-radius: 10px;
+}
+
+.tabelas {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.tabelas table {
+    width: 100%;
+}
+
+.tabelas table tr,
+.Ipiranga {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+table tr td img,
+.Ipiranga img {
+    margin: 10px;
+    border-radius: 5px; 
+}

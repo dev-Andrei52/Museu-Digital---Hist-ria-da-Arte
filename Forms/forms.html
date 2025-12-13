@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Formulário</title>
+
+    <link rel="stylesheet" href="forms.css">
+</head>
+
+
+<body>
+
+  <form method="post" action="enviar.php">
+
+<br>
+
+<div class="textos">
+
+    <div class="container">
+
+        <h1> "Grupo dos artistas" </h1>
+
+            <div class="seta">
+              <a href="../Content/Comtemporaneidade/contemporaneidade.html" target="_top"> <img src="./../Imagens/Seta.png" width="50px" height="50px"> </a>
+            </div>
+
+    </div>
+
+    <h2> Preencha o formulário abaixo para se inscrever no grupo dos artistas e expor as suas obras: </h3>
+ 
+</div>
+
+
+<div class="container">
+
+<fieldset class="fieldset_pai">
+
+
+  <div class="fundo_todo">
+  <div class="formulario">
+
+         <br>  
+         <br>
+
+    <div class="centralizar">
+      <label for="nome"> Nome: </label> <br>
+      <input type="text" name="nome" class="caixa_padrao" placeholder="Insira seu nome / Enter your name" maxlength="35" required>
+    </div>
+
+         <br>  
+         <br>
+
+    <div class="centralizar">
+      <label for="sobrenome"> Sobrenome: </label> <br>
+      <input type="text" name="sobrenome" class="caixa_padrao" placeholder="Insira seu sobrenome / Enter your lastname" maxlength="35" required>
+    </div>
+
+         <br>
+         <br>
+         <br>
+         <br>
+
+    <fieldset> 
+
+        <div class="fieldset_filho" >
+
+              &nbsp;<span class="centralizar"> Quando você nasceu? </span>
+
+              <input type="date" class="alinhar" required>
+
+                <br>
+                <br>
+            <div class="centralizar">
+
+                <div class="idades">
+                  <input type="radio" name="idade" value="idade13" required>
+                  <label for="idade13">Idade entre 13 e 17 anos</label>
+
+                    <br>
+                    <br>
+
+                  <input type="radio" name="idade" value="idade18" required checked>
+                  <label for="idade18">Idade entre 18 e 25 anos</label>
+
+                    <br>
+                    <br>
+
+                  <input type="radio" name="idade" value="idade26" required>
+                  <label for="idade26">Idade entre 26 e 33 anos</label>
+
+                    <br>
+                    <br>
+
+                  <input type="radio" name="idade" value="idade40" required>
+                  <label for="idade40">Idade acima de 40 anos:</label> <br>
+                  <input type="number" placeholder="ex: 51 anos..." style="width: 100px;">
+                
+            </div>
+            
+            <br>
+            
+        </div>
+    
+    </fieldset>
+
+         <br>
+         <br>
+         <br>
+
+    <div class="centralizar">
+      <label for="telefone"> Telefone: </label> <br>
+      <input type="tel" name="telefone" class="caixa_padrao" placeholder="(99) 9999-9999" required>
+    </div>
+
+         <br>
+         <br>
+
+    <div class="centralizar">
+      <label for="email"> Email: </label> <br>
+      <input type="email" name="email" class="caixa_padrao" placeholder="email@exemplo.com" required>
+    </div>
+
+         <br>
+         <br>
+         <br>
+
+    <div class="periodos">
+  
+      <h3> Qual o é o seu movimento favorito da História da Arte? </h3>
+
+      <img src="Periodos_1.png">
+
+      <div class="centralizar">
+        <input type="range" name="fanatismo" style="width: 700px" required>
+      </div>
+
+      <img src="Periodos_2.png">
+
+    </div>
+
+         <br>
+         <br>
+         <br>
+
+    <fieldset class="fieldset">
+
+      <div class="fieldset_filho">
+        
+        <legend class="centro"> Qual é o seu artista preferido? </legend>
+
+         <br>
+
+        <select name="album" style="width: 285px;" size="10">
+          <option value="vazio" disabled> Selecione o seu artista favorito: </option> <br>
+
+        <optgroup label="Arte da Antiguidade:">
+          <option value="fideas">Fídias (Arte Grega)</option>
+          <option value="praxiteles">Praxíteles (Arte Grega)</option>
+          <option value="apeles">Apeles (Período Helênico)</option>
+        </optgroup>
+
+        <optgroup label="Idade Média e Renascimento:">
+          <option value="giotto">Giotto (Pré-Renascimento)</option>
+          <option value="duccio">Duccio</option>
+          <option value="leonardo_da_vinci">Leonardo da Vinci</option>
+          <option value="michelangelo">Michelangelo</option>
+          <option value="rafael">Rafael</option>
+          <option value="ticiano">Ticiano</option>
+        </optgroup>
+
+        <optgroup label="Barroco e Neoclassicismo:">
+          <option value="caravaggio">Caravaggio</option>
+          <option value="bernini">Bernini</option>
+          <option value="velazquez">Diego Velázquez</option>
+          <option value="rembrandt">Rembrandt</option>
+          <option value="goya">Francisco Goya</option>
+          <option value="david">Jacques-Louis David (Neoclassicismo)</option>
+          <option value="ingres">Ingres</option>
+        </optgroup>
+
+        <optgroup label="Século XIX - Romantismo ao Realismo:">
+          <option value="delacroix">Delacroix</option>
+          <option value="turner">J. M. W. Turner</option>
+          <option value="courbet">Courbet (Realismo)</option>
+          <option value="manet">Édouard Manet</option>
+          <option value="monet">Claude Monet</option>
+          <option value="renoir">Pierre-Auguste Renoir</option>
+          <option value="vangogh">Vincent van Gogh</option>
+          <option value="gauguin">Paul Gauguin</option>
+        </optgroup>
+
+        <optgroup label="Arte Moderna:">
+          <option value="cezanne">Paul Cézanne</option>
+          <option value="matisse">Henri Matisse</option>
+          <option value="picasso">Pablo Picasso</option>
+          <option value="braque">Georges Braque</option>
+          <option value="mondrian">Piet Mondrian</option>
+          <option value="kandinsky">Wassily Kandinsky</option>
+          <option value="duchamp">Marcel Duchamp</option>
+          <option value="frida_kahlo">Frida Kahlo</option>
+          <option value="dali">Salvador Dalí</option>
+        </optgroup>
+
+        <optgroup label="Arte Contemporânea:">
+          <option value="andy_warhol">Andy Warhol</option>
+          <option value="roy_lichtenstein">Roy Lichtenstein</option>
+          <option value="banksy">Banksy</option>
+          <option value="jeff_koons">Jeff Koons</option>
+          <option value="yoko_ono">Yoko Ono</option>
+          <option value="damien_hirst">Damien Hirst</option>
+        </optgroup>
+        
+        </select>
+
+         <br>
+         <br>
+
+        <label for="outro"> Outro: </label> <br>
+        <textarea name="outro" class="caixa_padrao" placeholder="Quem te inpira a criar? / Who inspires you to create? "></textarea>
+
+         <br>
+         <br>
+         <br>
+
+         <label for="obras">Obra de Arte preferida:</label> <br>
+         <input type="search" name="obras" class="caixa_padrao" list="obras-primas" placeholder="Pesquise o nome e/ou artista: ">
+
+         <datalist id="obras-primas">
+             <option value="Leonardo da Vinci - Mona Lisa">
+             <option value="Leonardo da Vinci - A Última Ceia">
+             <option value="Leonardo da Vinci - Homem Vitruviano">
+             <option value="Leonardo da Vinci - Dama com Arminho">
+             <option value="Michelangelo - A Criação de Adão">
+             <option value="Michelangelo - Juízo Final">
+             <option value="Rafael Sanzio - Escola de Atenas">
+             <option value="Rafael Sanzio - A Transfiguração">
+             <option value="Rafael Sanzio - Madonna Sistina">
+             <option value="Vincent van Gogh - Noite Estrelada">
+             <option value="Vincent van Gogh - Girassóis">
+             <option value="Vincent van Gogh - Quarto em Arles">
+             <option value="Claude Monet - Impressão, Nascer do Sol">
+             <option value="Claude Monet - Nenúfares">
+             <option value="Claude Monet - Mulher com Sombrinha">
+             <option value="Pablo Picasso - Guernica">
+             <option value="Pablo Picasso - Les Demoiselles d'Avignon">
+             <option value="Pablo Picasso - O Velho Guitarrista">
+             <option value="Salvador Dalí - A Persistência da Memória">
+             <option value="Salvador Dalí - Cisnes Refletindo Elefantes">
+             <option value="Salvador Dalí - A Tentação de Santo Antônio">
+             <option value="Rembrandt - A Ronda Noturna">
+             <option value="Rembrandt - A Lição de Anatomia do Dr. Tulp">
+             <option value="Rembrandt - O Regresso do Filho Pródigo">
+             <option value="Sandro Botticelli - O Nascimento de Vênus">
+             <option value="Sandro Botticelli - A Primavera">
+             <option value="Sandro Botticelli - Adoração dos Magos">        
+             <option value="Edvard Munch - O Grito">
+             <option value="Edvard Munch - Madonna">
+             <option value="Edvard Munch - Ansiedade">
+         </datalist>
+         
+
+         <br>
+         <br>
+
+        <label for="outro"> Outra: </label> <br>
+        <textarea name="outro" class="caixa_padrao" placeholder="Nome da sua obra de arte preferida: "></textarea>
+      
+      </div>
+
+  </fieldset>
+
+         <br>
+         <br>
+
+  <fieldset>
+
+    <div class="fieldset_filho">
+
+      <legend class="centro"> Qual é o seu país? </legend>
+      <label for="pais">Pesquisar país:</label> <br>
+      <input type="search" name="pais" class="caixa_padrao" list="paises" placeholder="Digite o país... / Enter your country..." required>
+      <datalist id="paises">
+        <option value="Brasil">
+        <option value="Argentina">
+        <option value="Canadá">
+        <option value="Chile">
+        <option value="México">
+        <option value="Estados Unidos">
+        <option value="Outro">
+      </datalist>
+
+         <br>
+         <br>
+
+        <label for="outro"> Outro: </label> <br>
+        <textarea name="outro" class="caixa_padrao" placeholder="De onde você é? / Where are you from?"></textarea>
+        
+    </div>
+
+  </fieldset>
+
+         <br>
+         <br>
+         <br>
+
+  <fieldset>
+
+    <div class="fieldset_filho">
+
+      <legend class="centro"> Por onde você conheceu o site? </legend>
+
+      <div class="quadrados">
+        <input type="checkbox" name="estatisticas" id="chrome" required>
+        <label for="chrome"> Chrome </label>
+         &nbsp;&nbsp;&nbsp;
+        <input type="checkbox" name="estatisticas" id="youtube" required>
+        <label for="youtube"> Youtube </label>
+         &nbsp;&nbsp;
+        <input type="checkbox" name="estatisticas" id="pinterest" required>
+        <label for="pinterest"> Pinterest </label>
+      </div>
+
+      <div class="quadrados">
+        <input type="checkbox" name="estatisticas" id="instagram">
+        <label for="instagram"> Instagram </label>
+         
+        <input type="checkbox" name="estatisticas" id="threads">
+        <label for="threads"> Threads </label>
+        &nbsp;&nbsp;
+        <input type="checkbox" name="estatisticas" id="tiktok">
+        <label for="tiktok"> TikTok </label>
+      </div>
+
+      <div class="quadrados">
+        <input type="checkbox" name="estatisticas" id="whatsapp">
+        <label for="whatsapp"> WhatsApp </label>
+
+        <input type="checkbox" name="estatisticas" id="facebook">
+        <label for="facebook"> Facebook </label>
+
+        <input type="checkbox" name="estatisticas" id="conhecidos">
+        <label for="conhecidos"> Conhecidos </label>
+      </div>
+    
+         <br>
+         
+      <label for="outro"> Outro: </label> <br>
+      <textarea name="outro" class="caixa_padrao" placeholder="Conte-nos como você conheceu o site / Tell us how you found the website..."></textarea>
+    
+    </div>
+  
+  </fieldset>
+
+         <br>
+         <br>
+
+  <fieldset>
+
+    <div class="fieldset_filho">
+
+      <legend> Mural dos artistas </legend>
+
+            <br>
+
+        <label for="arquivo">Exponha suas obras de arte no Museu Digital: </label>
+
+            <br>
+            <br>
+
+        <input type="file" name="arquivo">
+
+            <br>
+            <br>
+
+          <label for="nome_obra"> Nome da Obra: </label> <br>
+          <input type="text" name="nome_obra" class="caixa_padrao" placeholder="Ex: La Gioconda" maxlength="35">
+
+            <br>
+            <br>
+
+        <label for="descripition"> Descrição: </label> <br>
+        <textarea name="descripition" class="caixa_padrao" placeholder="Faça um resumo da Obra / Summarize your artwork..."></textarea>
+
+            <br>
+            <br>
+
+        <label for="motivation"> Motivo de Criação: </label> <br>
+        <textarea name="motivation" class="caixa_padrao" placeholder="O que te motivou a criar? / What was your motivation?"></textarea>
+
+            <br>
+            <br>
+        <label for="meaning"> Significado da Obra: </label> <br>
+        <textarea name="meaning" class="caixa_padrao" placeholder="O que a obra representa? / What does the artwork represent?"></textarea>
+
+            <br>
+            <br>
+
+        <label for="date"> Quando Você Finalizou a Obra? </label>
+
+            <br>
+            <br>
+                    
+        <input type="date" name="date" class="alinhar" required>
+      
+    </div>
+  
+  </fieldset>
+
+         <br>
+         <br>
+
+    <div class="centralizar">
+      &nbsp;&nbsp; <label for="submit"> Confirmar Inscrição: </label> <br>
+      <input type="submit" value="Confirmar" class="alinhar" required>
+    </div>
+
+         <br>
+         <br>
+
+</div>
+</div>
+</div>
+
+</form>
+</body>
+</html>
