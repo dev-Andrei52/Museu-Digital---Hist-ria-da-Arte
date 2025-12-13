@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 .tudo {
     margin-top: 40px;
     margin-left: 200px;
@@ -31,4 +32,39 @@ body {
 
 h3 {
     margin-top: 30px;
+=======
+.tudo {
+    margin-top: 40px;
+    margin-left: 200px;
+}
+
+body {
+    background-image: url("../../Imagens/background.png");
+    background-size: cover;
+}
+
+.container {
+    display: flex;
+    margin-left: 150px;
+    align-items: center;
+    gap: 20px;
+}
+
+.perfil {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.perfil a {
+    position: relative;
+    left: 30px;
+    font-size: 20px;
+    text-decoration: none;
+}
+
+
+h3 {
+    margin-top: 30px;
+>>>>>>> 7b07b461feba98d18813f3e778535b988fda05cd
 }

@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 .imagens {
     margin-left: 200px;
     margin-right: 200px;
@@ -19,4 +20,27 @@ span {
     font-style: italic;
     text-decoration: underline;
     font-family: Arial, Helvetica, sans-serif;
+=======
+.imagens {
+    margin-left: 200px;
+    margin-right: 200px;
+}
+
+
+.galeria img, .space img {
+    width: 250px;
+    height: 250px;
+    margin: 20px;
+    border-radius: 10px;
+}
+
+ul {
+    margin-left: 20px;
+}
+
+span {
+    font-style: italic;
+    text-decoration: underline;
+    font-family: Arial, Helvetica, sans-serif;
+>>>>>>> 7b07b461feba98d18813f3e778535b988fda05cd
 }
